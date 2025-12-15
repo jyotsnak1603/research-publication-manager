@@ -1,0 +1,111 @@
+pub_id,title,summary,category,publication_type,published_date,updated_date,first_author
+cs-0001v1,AI for Healthcare,This study explores the role of artificial intelligence in healthcare diagnosis.,Artificial Intelligence,Journal,01-03-2022,01-04-2022,Dr. A. Kumar
+cs-0002v1,Machine Learning in Finance,An overview of machine learning applications in financial markets.,Machine Learning,Conference,15-07-2021,20-07-2021,Dr. P. Sen
+cs-0003v1,Natural Language Processing Trends,The latest advancements and applications of NLP in 2023.,Natural Language Processing,Journal,05-01-2023,25-01-2023,Dr. L. Mehta
+cs-0004v1,Ethics in AI,A critical look into the ethical concerns of artificial intelligence.,AI Ethics,Workshop,10-11-2022,12-11-2022,Dr. S. Iyer
+cs-0005v1,Deep Learning for Image Recognition,Application of deep learning in medical and satellite image recognition.,Computer Vision,Journal,01-08-2020,10-08-2020,Dr. R. Singh
+cs-0006v1,Reinforcement Learning in Robotics,Use of RL algorithms to teach robots complex behavior.,Robotics,Conference,01-12-2021,01-01-2022,Dr. T. Sharma
+cs-0007v1,AI in Education,How AI-powered tools are transforming teaching and learning.,EdTech,Symposium,20-02-2023,01-03-2023,Dr. M. Verma
+cs-0008v1,Data Privacy in AI Models,Challenges and solutions to preserving user data privacy in AI systems.,Data Security,Journal,30-09-2022,01-10-2022,Dr. N. Das
+cs-0009v1,AI for Climate Change Modeling,Modeling environmental changes using AI and big data techniques.,Climate Science,Conference,22-04-2021,01-05-2021,Dr. K. Joshi
+cs-0010v1,Generative AI and Art,How generative models like GANs are revolutionizing digital art.,Creative AI,Workshop,15-06-2023,20-06-2023,Dr. Y. Kapoor
+cs-0111v1,AI for Predictive Maintenance in Manufacturing,Using machine learning to predict equipment failures in industrial settings.,Machine Learning,Journal,10-02-2023,15-02-2023,Dr. V. Agarwal
+cs-0112v1,Ethical Frameworks for Autonomous Drones,Developing ethical guidelines for AI-driven drone operations.,AI Ethics,Symposium,20-05-2022,25-05-2022,Dr. S. Tiwari
+cs-0113v1,Computer Vision for Autonomous Navigation,Deep learning models for real-time navigation in self-driving vehicles.,Computer Vision,Conference,15-10-2021,20-10-2021,Dr. R. Kulkarni
+cs-0114v1,NLP for Multilingual Education,Leveraging NLP to create inclusive educational tools for diverse languages.,Natural Language Processing,Workshop,01-07-2023,05-07-2023,Dr. P. Vyas
+cs-0115v1,AI in Precision Medicine,Personalizing healthcare treatments using AI-driven data analysis.,Bioinformatics,Journal,10-08-2022,15-08-2022,Dr. M. Bhargava
+cs-0116v1,Reinforcement Learning for Supply Chain,Optimizing supply chain logistics with reinforcement learning algorithms.,Machine Learning,Conference,05-06-2021,10-06-2021,Dr. A. Dutta
+cs-0117v1,AI for Sustainable Urban Development,Using AI to design eco-friendly urban infrastructure.,Urban Tech,Workshop,15-04-2023,20-04-2023,Dr. N. Rao
+cs-0118v1,Data Security in Cloud-Based AI,Ensuring data privacy in cloud-hosted AI applications.,Data Security,Journal,01-11-2022,05-11-2022,Dr. J. Sengupta
+cs-0119v1,Generative AI for Content Creation,Using generative models to automate creative content production.,Creative AI,Conference,10-01-2023,15-01-2023,Dr. T. Malhotra
+cs-0120v1,Quantum AI for Optimization Problems,Exploring quantum computing to solve complex AI optimization tasks.,Quantum Computing,Journal,20-09-2021,25-09-2021,Dr. R. Chopra
+cs-0121v1,AI for Disaster Prediction,Using AI to forecast natural disasters with high accuracy.,Disaster Tech,Conference,15-03-2022,20-03-2022,Dr. S. Banerjee
+cs-0122v1,Deep Learning for Speech Synthesis,Advancements in text-to-speech systems using deep learning.,Speech Recognition,Journal,10-05-2023,15-05-2023,Dr. V. Nair
+cs-0123v1,AI Ethics in Surveillance Systems,Examining ethical implications of AI in surveillance technology.,AI Ethics,Symposium,01-07-2021,05-07-2021,Dr. P. Gupta
+cs-0124v1,Computer Vision for Retail Automation,AI-driven visual systems for inventory and customer analytics.,Computer Vision,Workshop,15-09-2022,20-09-2022,Dr. R. Sharma
+cs-0125v1,Machine Learning for Fraud Detection,Detecting financial fraud using advanced ML techniques.,Machine Learning,Journal,01-03-2023,05-03-2023,Dr. A. Patel
+cs-0126v1,NLP for Legal Automation,Automating legal document processing with NLP tools.,Natural Language Processing,Conference,10-11-2021,15-11-2021,Dr. S. Yadav
+cs-0127v1,AI in Smart Grids,Optimizing energy distribution with AI-driven smart grids.,Energy Tech,Journal,20-06-2022,25-06-2022,Dr. M. Reddy
+cs-0128v1,Robotics for Healthcare Assistance,AI-driven robots for patient care and rehabilitation.,Robotics,Conference,01-08-2023,05-08-2023,Dr. J. Saxena
+cs-0129v1,AI for Environmental Monitoring,Tracking environmental changes using AI and sensor data.,Climate Science,Workshop,10-04-2021,15-04-2021,Dr. T. Roy
+cs-0130v1,Deep Learning for Video Analytics,Real-time video analysis using deep learning models.,Computer Vision,Journal,05-12-2022,10-12-2022,Dr. N. Mishra
+cs-0131v1,AI in Financial Risk Assessment,Predicting financial risks with AI-driven models.,Machine Learning,Conference,20-02-2023,25-02-2023,Dr. R. Jain
+cs-0132v1,Ethics in AI-Driven Healthcare,Addressing ethical concerns in AI healthcare applications.,AI Ethics,Symposium,15-08-2021,20-08-2021,Dr. P. Shah
+cs-0133v1,NLP for Customer Support Automation,Building intelligent chatbots for customer service.,Natural Language Processing,Workshop,01-10-2022,05-10-2022,Dr. S. Kumar
+cs-0134v1,AI for Precision Agriculture,Enhancing crop yield with AI-driven farming techniques.,AgriTech,Journal,10-06-2023,15-06-2023,Dr. V. Dutta
+cs-0135v1,Computer Vision for Security Systems,AI-based visual systems for enhanced security monitoring.,Computer Vision,Conference,20-05-2021,25-05-2021,Dr. A. Malhotra
+cs-0136v1,Quantum Machine Learning for Cryptography,Using quantum AI for secure cryptographic systems.,Quantum Computing,Journal,15-07-2022,20-07-2022,Dr. R. Tiwari
+cs-0137v1,AI in Transportation Optimization,Optimizing transportation networks with AI algorithms.,Transportation Tech,Workshop,01-04-2023,05-04-2023,Dr. S. Nair
+cs-0138v1,Deep Learning for Medical Diagnostics,Improving diagnostic accuracy with deep learning models.,Bioinformatics,Conference,10-09-2021,15-09-2021,Dr. M. Gupta
+cs-0139v1,AI Ethics in Education Technology,Examining ethical issues in AI-driven educational tools.,AI Ethics,Journal,20-11-2022,25-11-2022,Dr. J. Patel
+cs-0140v1,Machine Learning for Energy Forecasting,Predicting energy demands with ML algorithms.,Energy Tech,Conference,20-01-2023,25-01-2023,Dr. T. Sharma
+cs-0141v1,NLP for Sentiment Analysis,Analyzing user sentiments with advanced NLP techniques.,Natural Language Processing,Workshop,15-06-2021,20-06-2021,Dr. R. Kulkarni
+cs-0142v1,AI for Smart Cities,Developing AI-driven solutions for urban management.,Urban Tech,Journal,01-08-2022,05-08-2022,Dr. S. Vyas
+cs-0143v1,Computer Vision for Wildlife Monitoring,Using AI to track wildlife populations via drones.,Computer Vision,Conference,20-05-2023,25-05-2023,Dr. P. Bhargava
+cs-0144v1,AI in Supply Chain Resilience,Building resilient supply chains with AI technologies.,Machine Learning,Workshop,01-10-2021,05-10-2021,Dr. N. Dutta
+cs-0145v1,Generative AI for Music Composition,Creating music with generative AI models.,Creative AI,Journal,10-03-2022,15-03-2022,Dr. A. Rao
+cs-0146v1,AI Ethics in Autonomous Vehicles,Addressing moral dilemmas in self-driving car systems.,AI Ethics,Symposium,15-07-2023,20-07-2023,Dr. V. Sengupta
+cs-0147v1,Deep Learning for Audio Processing,Advancements in audio signal processing with DL.,Audio Tech,Conference,10-12-2021,15-12-2021,Dr. R. Malhotra
+cs-0148v1,AI for Waste Management,Optimizing waste sorting with AI-driven systems.,Waste Tech,Journal,01-09-2022,05-09-2022,Dr. S. Chopra
+cs-0149v1,NLP for News Summarization,Automating news article summarization with NLP.,Natural Language Processing,Workshop,15-02-2023,20-02-2023,Dr. J. Banerjee
+cs-0150v1,AI in Healthcare Logistics,Streamlining healthcare logistics with AI solutions.,Healthcare Tech,Conference,10-07-2021,15-07-2021,Dr. T. Nair
+cs-0151v1,Computer Vision for Retail Analytics,AI-driven visual analytics for retail optimization.,Computer Vision,Journal,20-04-2022,25-04-2022,Dr. P. Reddy
+cs-0152v1,Machine Learning for Cybersecurity,Detecting cyber threats with ML algorithms.,Cybersecurity,Conference,01-06-2023,05-06-2023,Dr. S. Shah
+cs-0153v1,AI Ethics in Data Science,Examining ethical issues in AI-driven data analysis.,AI Ethics,Symposium,20-08-2021,25-08-2021,Dr. R. Kumar
+cs-0154v1,Deep Learning for Gaming AI,Enhancing game AI with deep learning techniques.,Gaming Tech,Workshop,15-10-2022,20-10-2022,Dr. V. Gupta
+cs-0155v1,NLP for Voice Assistants,Building advanced voice assistants with NLP.,Natural Language Processing,Journal,20-03-2023,25-03-2023,Dr. A. Saxena
+cs-0156v1,AI for Renewable Energy Systems,Optimizing renewable energy with AI technologies.,Energy Tech,Conference,05-11-2021,10-11-2021,Dr. S. Patel
+cs-0157v1,Computer Vision for Medical Imaging,AI-driven analysis of medical imaging data.,Computer Vision,Journal,10-06-2022,15-06-2022,Dr. J. Roy
+cs-0158v1,AI in Construction Management,Using AI for efficient construction project management.,Construction Tech,Workshop,20-04-2023,25-04-2023,Dr. T. Mishra
+cs-0159v1,Machine Learning for Disaster Response,AI-driven solutions for disaster response operations.,Disaster Tech,Conference,15-05-2021,20-05-2021,Dr. R. Yadav
+cs-0160v1,AI Ethics in Robotics,Addressing ethical concerns in AI-driven robotics.,AI Ethics,Journal,15-12-2022,20-12-2022,Dr. S. Nair
+cs-0161v1,NLP for Educational Content Creation,Automating educational content with NLP tools.,EdTech,Workshop,05-01-2023,10-01-2023,Dr. P. Sharma
+cs-0162v1,Deep Learning for Financial Forecasting,Using deep learning for accurate market predictions.,Machine Learning,Conference,15-09-2021,20-09-2021,Dr. V. Kulkarni
+cs-0163v1,AI for Smart Home Automation,Developing AI-driven smart home systems.,Smart Home Tech,Journal,01-07-2022,05-07-2022,Dr. A. Bhargava
+cs-0164v1,Computer Vision for Agriculture,AI-driven visual systems for crop monitoring.,Computer Vision,Conference,15-05-2023,20-05-2023,Dr. S. Dutta
+cs-0165v1,AI in Transportation Safety,Enhancing transportation safety with AI systems.,Transportation Tech,Workshop,20-06-2021,25-06-2021,Dr. R. Rao
+cs-0166v1,Quantum AI for Drug Discovery,Using quantum computing for AI-driven drug discovery.,Quantum Computing,Journal,20-08-2022,25-08-2022,Dr. J. Sengupta
+cs-0167v1,AI Ethics in Finance,Examining ethical issues in AI financial systems.,AI Ethics,Symposium,10-02-2023,15-02-2023,Dr. T. Malhotra
+cs-0168v1,NLP for Social Media Analytics,Analyzing social media trends with NLP techniques.,Natural Language Processing,Conference,20-10-2021,25-10-2021,Dr. S. Chopra
+cs-0169v1,Machine Learning for Supply Chain Forecasting,Predicting supply chain demands with ML models.,Machine Learning,Journal,15-04-2022,20-04-2022,Dr. P. Banerjee
+cs-0170v1,Computer Vision for Security Analytics,AI-driven visual systems for security monitoring.,Computer Vision,Workshop,10-07-2023,15-07-2023,Dr. R. Nair
+cs-0171v1,AI for Healthcare Automation,Automating healthcare processes with AI technologies.,Healthcare Tech,Conference,01-12-2021,05-12-2021,Dr. V. Shah
+cs-0172v1,Deep Learning for Climate Modeling,Using deep learning for accurate climate predictions.,Climate Science,Journal,20-09-2022,25-09-2022,Dr. S. Kumar
+cs-0173v1,AI Ethics in Smart Cities,Ethical considerations for AI in urban management.,AI Ethics,Symposium,15-03-2023,20-03-2023,Dr. A. Patel
+cs-0174v1,NLP for Customer Feedback Analysis,Analyzing customer feedback with NLP tools.,Natural Language Processing,Conference,20-07-2021,25-07-2021,Dr. T. Reddy
+cs-0175v1,Machine Learning for Predictive Analytics,Using ML for predictive analytics in business.,Machine Learning,Journal,10-11-2022,15-11-2022,Dr. R. Saxena
+cs-0176v1,Computer Vision for Autonomous Systems,AI-driven visual systems for autonomous robots.,Computer Vision,Workshop,20-06-2023,25-06-2023,Dr. S. Yadav
+cs-0177v1,AI for Energy Efficiency,Optimizing energy consumption with AI systems.,Energy Tech,Conference,10-08-2021,15-08-2021,Dr. P. Gupta
+cs-0178v1,Deep Learning for Text Analysis,Advanced text analysis using deep learning models.,Natural Language Processing,Journal,01-05-2022,05-05-2022,Dr. V. Malhotra
+cs-0179v1,AI Ethics in Healthcare Diagnostics,Ethical issues in AI-driven diagnostic systems.,AI Ethics,Symposium,10-04-2023,15-04-2023,Dr. J. Sharma
+cs-0180v1,Computer Vision for Sports Analytics,AI-driven visual analysis for sports performance.,Sports Tech,Conference,01-09-2021,05-09-2021,Dr. R. Kulkarni
+cs-0181v1,Machine Learning for Retail Optimization,Optimizing retail operations with ML algorithms.,Machine Learning,Journal,05-10-2022,10-10-2022,Dr. S. Bhargava
+cs-0182v1,NLP for Legal Research,Automating legal research with NLP technologies.,Natural Language Processing,Workshop,15-01-2023,20-01-2023,Dr. A. Dutta
+cs-0183v1,AI for Disaster Management,Using AI for effective disaster management strategies.,Disaster Tech,Conference,10-06-2021,15-06-2021,Dr. T. Rao
+cs-0184v1,Deep Learning for Urban Planning,Using deep learning for urban development planning.,Urban Tech,Journal,20-07-2022,25-07-2022,Dr. P. Sengupta
+cs-0185v1,AI Ethics in Autonomous Systems,Ethical considerations for autonomous AI systems.,AI Ethics,Symposium,01-05-2023,05-05-2023,Dr. S. Malhotra
+cs-0186v1,Computer Vision for Environmental Monitoring,AI-driven visual systems for environmental tracking.,Climate Science,Conference,15-11-2021,20-11-2021,Dr. R. Chopra
+cs-0187v1,Machine Learning for Healthcare Prediction,Predicting healthcare outcomes with ML models.,Machine Learning,Journal,15-08-2022,20-08-2022,Dr. V. Banerjee
+cs-0188v1,NLP for Automated Reporting,Automating report generation with NLP tools.,Natural Language Processing,Workshop,20-02-2023,25-02-2023,Dr. J. Nair
+cs-0189v1,AI for Renewable Energy Optimization,Optimizing renewable energy systems with AI.,Energy Tech,Conference,15-07-2021,20-07-2021,Dr. S. Shah
+cs-0190v1,Deep Learning for Autonomous Vehicles,AI-driven navigation for self-driving cars.,Autonomous Vehicles,Journal,10-09-2022,15-09-2022,Dr. T. Kumar
+cs-0191v1,AI in Healthcare Automation,Automating healthcare processes with AI systems.,Healthcare Tech,Workshop,15-06-2023,20-06-2023,Dr. P. Patel
+cs-0192v1,Computer Vision for Security Systems,AI-driven visual systems for enhanced security.,Computer Vision,Conference,10-10-2021,15-10-2021,Dr. R. Yadav
+cs-0193v1,Machine Learning for Supply Chain Optimization,Optimizing supply chain logistics with ML.,Machine Learning,Journal,01-04-2022,05-04-2022,Dr. S. Saxena
+cs-0194v1,AI Ethics in Data Privacy,Ethical issues in AI-driven data privacy solutions.,AI Ethics,Symposium,10-03-2023,15-03-2023,Dr. A. Gupta
+cs-0195v1,NLP for Voice Recognition,Advancements in voice recognition with NLP.,Natural Language Processing,Conference,15-08-2021,20-08-2021,Dr. V. Sharma
+cs-0196v1,Deep Learning for Climate Prediction,Using deep learning for accurate climate modeling.,Climate Science,Journal,05-11-2022,10-11-2022,Dr. J. Kulkarni
+cs-0197v1,AI for Smart Transportation,Developing AI-driven transportation systems.,Transportation Tech,Workshop,20-01-2023,25-01-2023,Dr. S. Bhargava
+cs-0198v1,Computer Vision for Healthcare Diagnostics,AI-driven visual systems for medical diagnostics.,Computer Vision,Conference,05-06-2021,10-06-2021,Dr. T. Dutta
+cs-0199v1,Machine Learning for Financial Analytics,Using ML for financial market analysis.,Machine Learning,Journal,10-07-2022,15-07-2022,Dr. P. Rao
+cs-0200v1,AI Ethics in Smart Homes,Ethical considerations for AI in smart home systems.,AI Ethics,Symposium,20-04-2023,25-04-2023,Dr. R. Sengupta
+cs-0201v1,NLP for Customer Service Automation,Automating customer service with NLP technologies.,Natural Language Processing,Conference,20-09-2021,25-09-2021,Dr. S. Malhotra
+cs-0202v1,Deep Learning for Retail Forecasting,Predicting retail trends with deep learning models.,Machine Learning,Journal,20-10-2022,25-10-2022,Dr. V. Chopra
+cs-0203v1,AI for Disaster Recovery,Using AI for efficient disaster recovery operations.,Disaster Tech,Workshop,10-05-2023,15-05-2023,Dr. J. Banerjee
+cs-0204v1,Computer Vision for Autonomous Drones,AI-driven visual systems for drone navigation.,Computer Vision,Conference,01-11-2021,05-11-2021,Dr. S. Nair
+cs-0205v1,AI in Energy Management,Optimizing energy systems with AI technologies.,Energy Tech,Journal,15-06-2022,20-06-2022,Dr. T. Shah
+cs-0206v1,NLP for Educational Assessment,Automating student assessments with NLP tools.,EdTech,Workshop,01-02-2023,05-02-2023,Dr. P. Kumar
+cs-0207v1,Machine Learning for Security Analytics,Using ML for advanced security threat detection.,Cybersecurity,Conference,01-07-2021,05-07-2021,Dr. R. Patel
+cs-0208v1,Deep Learning for Urban Analytics,Analyzing urban data with deep learning models.,Urban Tech,Journal,10-08-2022,15-08-2022,Dr. S. Yadav
+cs-0209v1,AI Ethics in Manufacturing,Ethical considerations for AI in manufacturing.,AI Ethics,Symposium,10-06-2023,15-06-2023,Dr. V. Saxena
+cs-0210v1,Computer Vision for Sports Performance,AI-driven visual analysis for sports training.,Sports Tech,Conference,05-10-2021,10-10-2021,Dr. A. Sharma
